@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PinkiLeaf Books</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+   <a href="index.html" class="brand">
+      <div class="logo">🌸</div>
+      <h1>PinkiLeaf</h1>
+    </a>
+    <nav class="navbar">
+      <a href="index.html" class="nav-link active">Home</a>
+      <a href="wishlist.html" class="nav-link">
+        Wishlist <span id="wishCount" class="wishlist-dot" style="display:none;">0</span>
+      </a>
+      <a href="cart.html" class="nav-link">
+        Cart (<span id="cartCount">0</span>)
+      </a>
+      <button id="darkModeToggle" class="btn btn-ghost">🌙 Dark Mode</button>
+      <a href="login.html" id="loginLink" class="btn btn-ghost">Login / Signup</a>
+      <span id="welcomeUser" class="welcome-text" style="display:none;"></span>
+      <a href="profile.html" id="profileLink" class="nav-link" style="display:none">Profile</a>
+      <button id="logoutBtn" class="btn btn-ghost" style="display: inline-block;">Logout</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>📚 PinkiLeaf — Curate Your Cozy Bookshelf</h1>
+    <p>Discover, wishlist, and order your favorite books online ✨</p>
+  </section>
+
+  <div class="toolbar">
+    <input id="searchInput" class="search-input" placeholder="🔍 Search by title or author" />
+    <select id="genreFilter" class="dropdown">
+      <option value="all">All genres</option>
+      <option value="Fiction">Fiction</option>
+      <option value="Romance">Romance</option>
+      <option value="Thriller">Thriller</option>
+      <option value="Nonfiction">Nonfiction</option>
+      <option value="Self-help">Self-help</option>
+      <option value="Business">Business</option>
+      <option value="Productivity">Productivity</option>
+      <option value="Fantasy">Fantasy</option>
+      <option value="Poetry">Poetry</option>
+      <option value="Kids">Kids</option>
+      <option value="Technology">Technology</option>
+    </select>
+    <select id="sortBy" class="dropdown">
+      <option value="featured">Featured</option>
+      <option value="price-asc">Price ↑</option>
+      <option value="price-desc">Price ↓</option>
+      <option value="title">Title</option>
+    </select>
+  </div>
+
+  <section id="book-list" class="book-section">
+    <h2>Explore Our Collection <span id="showingCount"></span></h2>
+    <div id="bookGrid" class="book-container">
+      </div>
+  </section>
+
+  <footer>
+    <p>© 2025 PinkiLeaf Books 🌸 | Crafted with ❤️ by Pinki</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

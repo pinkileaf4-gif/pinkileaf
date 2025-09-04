@@ -1,0 +1,777 @@
+/* ==================== GOOGLE FONTS ==================== */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap");
+
+/* ==================== VARIABLES ==================== */
+:root {
+  --pink-main: #ff69b4;
+  --pink-light: #ff94c2;
+  --pink-soft: #ffe6f3;
+  --bg-light: #fff5fa;
+  --bg-dark: #121212;
+  --card-light: #ffffff;
+  --card-dark: #1e1e1e;
+  --text-dark: #222;
+  --text-light: #fff;
+  --shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  --radius: 16px;
+}
+
+/* ==================== GLOBAL ==================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Dark Mode Support */
+body.dark {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+}
+
+/* ==================== HEADER ==================== */
+header {
+  background: linear-gradient(90deg, var(--pink-main), var(--pink-light));
+  padding: 14px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: var(--shadow);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand .logo {
+  font-size: 28px;
+}
+
+.brand h1 {
+  font-size: 22px;
+  color: white;
+  font-weight: 700;
+}
+
+/* ==================== NAVIGATION ==================== */
+.navbar {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.btn-ghost {
+  padding: 6px 12px;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* ==================== HERO SECTION ==================== */
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, var(--pink-main), var(--pink-light));
+  color: white;
+  border-radius: var(--radius);
+  margin: 20px auto;
+  max-width: 1200px;
+  box-shadow: var(--shadow);
+}
+
+.hero h1 {
+  font-size: 32px;
+}
+
+.hero p {
+  font-size: 18px;
+  max-width: 600px;
+  margin: 10px auto 20px;
+}
+
+.hero .btn-primary {
+  background-color: #fff;
+  color: var(--pink-main);
+  text-decoration: none;
+}
+
+.hero .btn-primary:hover {
+  background-color: #f0f0f0;
+}
+
+/* ==================== BUTTONS ==================== */
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: var(--radius);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-primary {
+  background-color: var(--pink-main);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: var(--pink-light);
+}
+
+.btn-dark {
+  background-color: var(--text-dark);
+  color: var(--text-light);
+}
+
+body.dark .btn-dark {
+  background-color: var(--text-light);
+  color: var(--text-dark);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--pink-main);
+  border: 1px solid var(--pink-main);
+}
+
+.btn-ghost:hover {
+  background: var(--pink-soft);
+}
+
+/* ==================== BOOK CARD & GRID ==================== */
+.book-section {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.book-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: var(--pink-main);
+}
+
+.book-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.book-card {
+  background: var(--card-light);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+body.dark .book-card {
+  background: var(--card-dark);
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+}
+
+.book-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.book-card .meta {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.book-card .title {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+
+.book-card .author {
+  color: #777;
+  font-size: 0.9rem;
+}
+
+body.dark .book-card .author {
+  color: #bbb;
+}
+
+.book-card .price {
+  font-weight: 700;
+  color: var(--pink-main);
+  font-size: 1.2rem;
+}
+
+.card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+/* ==================== TOOLBAR & FILTERS ==================== */
+.toolbar {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 15px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  border-radius: var(--radius);
+  background: var(--card-light);
+  box-shadow: var(--shadow);
+}
+
+body.dark .toolbar {
+  background: var(--card-dark);
+}
+
+.search-input {
+  flex: 1;
+  min-width: 200px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: transparent;
+  color: var(--text-dark);
+}
+
+body.dark .search-input {
+  border-color: #444;
+  color: var(--text-light);
+}
+
+.search-input::placeholder {
+  color: #aaa;
+}
+
+body.dark .search-input::placeholder {
+  color: #777;
+}
+
+.dropdown {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: transparent;
+  color: var(--text-dark);
+  cursor: pointer;
+}
+
+body.dark .dropdown {
+  background: #333;
+  color: var(--text-light);
+  border-color: #444;
+}
+
+.dropdown option {
+  background: var(--card-light);
+  color: var(--text-dark);
+}
+
+body.dark .dropdown option {
+  background: var(--card-dark);
+  color: var(--text-light);
+}
+
+
+/* ==================== CART PAGE STYLES ==================== */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: var(--card-light);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+body.dark .container {
+  background: var(--card-dark);
+}
+
+.container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: var(--pink-main);
+  font-size: 28px;
+}
+
+.cart-item {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-item img {
+  width: 80px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.cart-item:last-child {
+  border-bottom: none;
+}
+
+#cartSummary {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+#cartSummary div {
+  margin-bottom: 8px;
+}
+
+.btn-checkout {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* ==================== WISHLIST PAGE STYLES ==================== */
+.wishlist-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: var(--card-light);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+body.dark .wishlist-container {
+  background: var(--card-dark);
+}
+
+.wishlist-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: var(--pink-main);
+  font-size: 24px;
+}
+
+.wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.wishlist-card {
+  background: var(--card-light);
+  border-radius: var(--radius);
+  padding: 12px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+}
+
+.wishlist-dot {
+  background-color: #fff;
+  color: var(--pink-main);
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+/* Empty State Message */
+.empty-state {
+  text-align: center;
+  padding: 50px 20px;
+  border: 2px dashed var(--pink-soft);
+  border-radius: var(--radius);
+  margin-top: 30px;
+}
+
+.empty-state h3 {
+  font-size: 1.5rem;
+  color: var(--pink-main);
+  margin-bottom: 10px;
+}
+
+.empty-state p {
+  color: #777;
+}
+
+body.dark .empty-state p {
+  color: #bbb;
+}
+
+
+/* ==================== AUTH PAGE STYLES ==================== */
+.auth-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, var(--pink-soft), var(--pink-light));
+}
+
+body.dark .auth-body {
+  background: #000;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 400px;
+}
+
+.auth-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+body.dark .auth-card {
+  background: rgba(30, 30, 30, 0.8);
+  color: var(--text-light);
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.auth-form input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: transparent;
+  color: var(--text-dark);
+}
+
+body.dark .auth-form input {
+  background: #282828;
+  border-color: #444;
+  color: var(--text-light);
+}
+
+.auth-form input::placeholder {
+  color: #aaa;
+}
+
+.auth-form .btn {
+  font-size: 1rem;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.link {
+  color: var(--pink-main);
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* ==================== PROFILE PAGE STYLES ==================== */
+.profile-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background: var(--card-light);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+body.dark .profile-container {
+  background: var(--card-dark);
+}
+
+.profile-title {
+  color: var(--pink-main);
+  margin-bottom: 20px;
+}
+
+.profile-card {
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: var(--radius);
+  text-align: left;
+}
+
+body.dark .profile-card {
+  border-color: #444;
+}
+
+.profile-message {
+  font-size: 1.2rem;
+  color: var(--text-dark);
+}
+
+body.dark .profile-message {
+  color: var(--text-light);
+}
+
+/* ==================== CONFIRMATION PAGE STYLES ==================== */
+.confirmation-card {
+  padding: 40px;
+  text-align: center;
+  border: 2px solid var(--pink-main);
+  border-radius: var(--radius);
+  background: var(--card-light);
+  box-shadow: var(--shadow);
+}
+
+body.dark .confirmation-card {
+  background: var(--card-dark);
+}
+
+.confirmation-card h2 {
+  color: var(--pink-main);
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.confirmation-card p {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.confirmation-card strong {
+  color: var(--pink-main);
+}
+
+/* ==================== FOOTER ==================== */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #777;
+  border-top: 1px solid #eee;
+  margin-top: 40px;
+}
+
+body.dark footer {
+  color: #bbb;
+  border-color: #444;
+}
+
+/* ==================== RESPONSIVE DESIGN ==================== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    background: linear-gradient(135deg, var(--pink-main), var(--pink-light));
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 200px;
+    padding: 10px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    display: none; /* Hidden by default on mobile */
+  }
+
+  /* .navbar.open {
+    display: flex;
+  }
+
+  .nav-link,
+  .btn-ghost,
+  .logout-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.25);
+  }
+
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 20px;
+  } */
+
+  /* LOGOUT — match navbar style */
+
+ .logout-btn {
+  display: none; /* hidden until JS shows it */
+  background: rgba(255, 255, 255, 0.2);
+  border: 1.5px solid rgba(255, 255, 255, 0.4);
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 6px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(6px);
+  margin-left: 12px;
+}
+
+.logout-btn:hover {
+  background: rgba(255, 255, 255, 0.35);
+  border-color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.logout-btn:active {
+  transform: scale(0.96);
+}
+}
+
+
+.brand {
+  text-decoration: none;   /* remove underline */
+  color: inherit;          /* inherit color instead of default blue */
+  display: flex;
+  align-items: center;
+  gap: 8px;                /* space between 🌸 and text */
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.brand:hover {
+  text-decoration: none;   /* keep no underline on hover */
+  opacity: 0.9;            /* subtle hover effect */
+}
+
+
+#wishlistGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  justify-content: center;
+}
+#wishlistGrid .book-card {
+  max-width: 240px;
+  margin: auto;
+}
+
+.wish-btn {
+  background-color: #fff;
+  color: #ff4081;
+  border: 1px solid #ff4081;
+  transition: all 0.3s;
+}
+
+.wish-btn.active {
+  background-color: #ff4081;
+  color: #fff;
+}
+
+
+/* Checkout form styling */
+.checkout-form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.checkout-form .form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.checkout-form label {
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-dark, #333);
+}
+
+.checkout-form input {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: var(--radius, 8px);
+  font-size: 14px;
+}
+
+.checkout-form input:focus {
+  border-color: var(--pink-main, #ff69b4);
+  outline: none;
+  box-shadow: 0 0 4px rgba(255, 105, 180, 0.3);
+}
+
+.checkout-form .form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.checkout-form .form-row .form-group.half {
+  flex: 1;
+}
+
+.checkout-form button {
+  margin-top: 10px;
+  padding: 12px;
+  font-size: 16px;
+}
+
+
+a.btn,
+a.btn-primary,
+a.btn-checkout {
+  text-decoration: none; /* remove underline */
+  display: inline-block; /* makes it behave like a button */
+}
+
+
+
+.heart-icon {
+  color: #ccc; /* Default color */
+  cursor: pointer;
+}
+
+.heart-icon.active {
+  color: #e63946; /* Color when active/selected */
+}

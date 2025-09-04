@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PinkiLeaf Wishlist</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="brand">
+      <div class="logo">🌸</div>
+      <h1>PinkiLeaf</h1>
+    </a>
+    <nav class="navbar">
+      <a href="index.html" class="nav-link active">Home</a>
+      <a href="wishlist.html" class="nav-link">
+        Wishlist <span id="wishCount" class="wishlist-dot" style="display:none;">0</span>
+      </a>
+      <a href="cart.html" class="nav-link">
+        Cart (<span id="cartCount">0</span>)
+      </a>
+      <button id="darkModeToggle" class="btn btn-ghost">🌙 Dark Mode</button>
+      <a href="login.html" id="loginLink" class="btn btn-ghost">Login / Signup</a>
+      <span id="welcomeUser" class="welcome-text" style="display:none;"></span>
+      <a href="profile.html" id="profileLink" class="nav-link" style="display:none">Profile</a>
+      <button id="logoutBtn" class="btn btn-ghost" style="display: inline-block;">Logout</button>
+    </nav>
+  </header>
+
+  <main class="wishlist-container">
+    <h2>💝 Your Wishlist</h2>
+    <div id="wishlistGrid" class="wishlist-grid">
+      </div>
+    <div id="emptyWishlist" class="empty-state">
+      <h3>Your wishlist is empty!</h3>
+      <p>Browse our books and add your favorites to save them for later.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 PinkiLeaf Books 🌸 | Crafted with ❤️ by Pinki</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
